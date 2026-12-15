@@ -1,0 +1,19 @@
+{
+  "name": "worgeen-skills",
+  "owner": { "name": "Worgeen" },
+  "metadata": {
+    "description": "All of Worgeen's Claude Code plugins in one marketplace."
+  },
+  "plugins": [
+    {
+      "name": "video-learn",
+      "description": "Watch and learn from videos (local files or YouTube/Instagram/TikTok links) with few tokens.",
+      "source": { "source": "github", "repo": "Worgeen/video-learn" }
+    },
+    {
+      "name": "context-dashboard",
+      "description": "Context dashboard: gauges for context fill, what fills it, subagents' context, rate limits and cost estimate.",
+      "source": { "source": "github", "repo": "Worgeen/context-dashboard" }
+    }
+  ]
+}
