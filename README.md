@@ -27,5 +27,5 @@ Then turn on auto-update: `/plugin` → **Marketplaces** → `worgeen-skills` �
 Add one entry to `plugins` in `.claude-plugin/marketplace.json`:
 
 ```json
-{ "name": "<plugin-name>", "source": { "source": "github", "repo": "Worgeen/<repo>" } }
+{ "name": "<plugin-name>", "source": { "source": "url", "url": "https://github.com/Worgeen/<repo>.git" } }
 ```

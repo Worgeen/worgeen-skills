@@ -8,12 +8,12 @@
     {
       "name": "video-learn",
       "description": "Watch and learn from videos (local files or YouTube/Instagram/TikTok links) with few tokens.",
-      "source": { "source": "github", "repo": "Worgeen/video-learn" }
+      "source": { "source": "url", "url": "https://github.com/Worgeen/video-learn.git" }
     },
     {
       "name": "context-dashboard",
       "description": "Context dashboard: gauges for context fill, what fills it, subagents' context, rate limits and cost estimate.",
-      "source": { "source": "github", "repo": "Worgeen/context-dashboard" }
+      "source": { "source": "url", "url": "https://github.com/Worgeen/context-dashboard.git" }
     }
   ]
 }
