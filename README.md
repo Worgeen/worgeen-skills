@@ -19,6 +19,14 @@ Marketplace with all of Worgeen's Claude Code plugins. Each plugin lives in its 
 
 Then turn on auto-update: `/plugin` → **Marketplaces** → `worgeen-skills` → enable auto-update.
 
+## Install in the Claude app (syncs with your account)
+
+1. Open **Customize → Plugins → Add → Add marketplace**.
+2. Enter `Worgeen/worgeen-skills`.
+3. Add the plugins that you want.
+
+Use one way for each plugin: the app or the commands above, not both.
+
 ## Release a new version of a plugin
 
 1. In the plugin's repository, increase `"version"` in `.claude-plugin/plugin.json`. Without a new version number, other computers do not update.
