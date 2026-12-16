@@ -7,6 +7,7 @@ Marketplace with all of Worgeen's Claude Code plugins. Each plugin lives in its 
 | video-learn | [Worgeen/video-learn](https://github.com/Worgeen/video-learn) |
 | context-dashboard | [Worgeen/context-dashboard](https://github.com/Worgeen/context-dashboard) |
 | scraping-detalhado | [Worgeen/scraping-detalhado](https://github.com/Worgeen/scraping-detalhado) |
+| raiz-de-conhecimento | [Worgeen/raiz-de-conhecimento](https://github.com/Worgeen/raiz-de-conhecimento) |
 
 ## Install (once per computer)
 
@@ -15,6 +16,7 @@ Marketplace with all of Worgeen's Claude Code plugins. Each plugin lives in its 
 /plugin install video-learn@worgeen-skills
 /plugin install context-dashboard@worgeen-skills
 /plugin install scraping-detalhado@worgeen-skills
+/plugin install raiz-de-conhecimento@worgeen-skills
 ```
 
 Then turn on auto-update: `/plugin` → **Marketplaces** → `worgeen-skills` → enable auto-update.

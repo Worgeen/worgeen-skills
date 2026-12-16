@@ -19,6 +19,11 @@
       "name": "scraping-detalhado",
       "description": "Scrape web pages, docs, PDFs, YouTube and social media into complete Markdown files (r.jina.ai, then headless Chrome, then your Chrome with permission).",
       "source": { "source": "url", "url": "https://github.com/Worgeen/scraping-detalhado.git" }
+    },
+    {
+      "name": "raiz-de-conhecimento",
+      "description": "The librarian of your second brain: saves, sorts, finds and protects knowledge in small linked Markdown files.",
+      "source": { "source": "url", "url": "https://github.com/Worgeen/raiz-de-conhecimento.git" }
     }
   ]
 }
